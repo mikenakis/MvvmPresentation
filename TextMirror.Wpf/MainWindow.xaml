@@ -6,17 +6,13 @@
         xmlns:viewmodels="clr-namespace:TextMirror.Wpf"
         mc:Ignorable="d"
         Title="Text Mirror (WPF)" Height="200" Width="400"
-        WindowStartupLocation="CenterScreen"
-        d:DataContext="{d:DesignInstance Type=viewmodels:MainViewModel}">
+        d:DataContext="{d:DesignInstance Type=viewmodels:MainViewModel}"
+		WindowStartupLocation="CenterScreen">
 	<StackPanel Margin="20">
-		<Grid Margin="0,0,0,10">
-			<Grid.ColumnDefinitions>
-				<ColumnDefinition Width="Auto"/>
-				<ColumnDefinition Width="*"/>
-			</Grid.ColumnDefinitions>
+		<StackPanel Orientation="Horizontal" Margin="0,0,0,10">
 			<TextBlock Text="Enter Name:" VerticalAlignment="Center" Margin="0,0,10,0"/>
-			<TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" Grid.Column="1"/>
-		</Grid>
+			<TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" Width="250"/>
+		</StackPanel>
 		<CheckBox Content="Make Bold" IsChecked="{Binding IsBold}" Margin="85,0,0,15"/>
 		<StackPanel Orientation="Horizontal">
 			<TextBlock Text="Preview: "/>
