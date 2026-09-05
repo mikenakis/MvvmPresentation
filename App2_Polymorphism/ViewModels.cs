@@ -1,6 +1,7 @@
 namespace App2_Polymorphism;
 
 using CommonLib;
+using Sys = System;
 
 public enum PaymentType
 {
@@ -57,7 +58,7 @@ public class MainViewModel : BaseViewModel
 					PaymentType.CreditCard => new CreditCardPaymentViewModel(),
 					PaymentType.PayPal => new PayPalPaymentViewModel(),
 					PaymentType.Crypto => new CryptoPaymentViewModel(),
-					_ => throw new System.ArgumentOutOfRangeException()
+					_ => throw new Sys.ArgumentOutOfRangeException()
 				};
 			}
 		}

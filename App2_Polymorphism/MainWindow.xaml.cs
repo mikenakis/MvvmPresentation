@@ -1,12 +1,12 @@
-using System.Windows;
-
 namespace App2_Polymorphism;
 
-public partial class MainWindow : Window
+using Wpf = System.Windows;
+
+public partial class MainWindow : Wpf.Window
 {
-    public MainWindow(MainViewModel viewModel)
-    {
-        InitializeComponent();
-        DataContext = viewModel;
-    }
+	public MainWindow( MainViewModel viewModel )
+	{
+		InitializeComponent();
+		DataContext = viewModel;
+	}
 }

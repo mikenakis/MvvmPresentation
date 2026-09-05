@@ -1,8 +1,8 @@
 namespace App3_Plurality;
 
 using CommonLib;
-using System.Collections.ObjectModel;
-using System.Windows.Input;
+using SysObjModel = System.Collections.ObjectModel;
+using WpfInput = System.Windows.Input;
 
 public class TodoItemViewModel : BaseViewModel
 {
@@ -30,9 +30,9 @@ public class MainViewModel : BaseViewModel
 {
 	private int itemCounter = 1;
 
-	public ObservableCollection<TodoItemViewModel> Items { get; } = new();
+	public SysObjModel.ObservableCollection<TodoItemViewModel> Items { get; } = new();
 
-	public ICommand AddItemCommand { get; }
+	public WpfInput.ICommand AddItemCommand { get; }
 
 	public MainViewModel()
 	{

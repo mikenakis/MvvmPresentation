@@ -1,8 +1,8 @@
 namespace App4_PolymorphicPlurality;
 
 using CommonLib;
-using System.Collections.ObjectModel;
-using System.Windows.Input;
+using SysObjModel = System.Collections.ObjectModel;
+using WpfInput = System.Windows.Input;
 
 public abstract class WidgetViewModel : BaseViewModel
 {
@@ -26,7 +26,7 @@ public class CounterWidgetViewModel : WidgetViewModel
 
 	public int Count { get; set => SetProperty( ref field, value ); }
 
-	public ICommand IncrementCommand { get; }
+	public WpfInput.ICommand IncrementCommand { get; }
 
 	public CounterWidgetViewModel()
 	{
@@ -43,11 +43,11 @@ public class ImageWidgetViewModel : WidgetViewModel
 
 public class MainViewModel : BaseViewModel
 {
-	public ObservableCollection<WidgetViewModel> Widgets { get; } = [];
+	public SysObjModel.ObservableCollection<WidgetViewModel> Widgets { get; } = [];
 
-	public ICommand AddHeaderCommand { get; }
-	public ICommand AddCounterCommand { get; }
-	public ICommand AddImageCommand { get; }
+	public WpfInput.ICommand AddHeaderCommand { get; }
+	public WpfInput.ICommand AddCounterCommand { get; }
+	public WpfInput.ICommand AddImageCommand { get; }
 
 	public MainViewModel()
 	{

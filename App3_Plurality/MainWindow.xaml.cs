@@ -1,8 +1,8 @@
 namespace App3_Plurality;
 
-using System.Windows;
+using Wpf = System.Windows;
 
-public partial class MainWindow : Window
+public partial class MainWindow : Wpf.Window
 {
 	public MainWindow( MainViewModel viewModel )
 	{

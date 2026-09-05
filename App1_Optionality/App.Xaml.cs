@@ -1,10 +1,10 @@
 namespace App1_Optionality;
 
-using System.Windows;
+using Wpf = System.Windows;
 
-public partial class App : Application
+public partial class App : Wpf.Application
 {
-	protected override void OnStartup( StartupEventArgs e )
+	protected override void OnStartup( Wpf.StartupEventArgs e )
 	{
 		base.OnStartup( e );
 		MainWindow window = new MainWindow( new MainViewModel() );
