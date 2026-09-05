@@ -1,4 +1,4 @@
-namespace WpfApp;
+﻿namespace TextMirror.Wpf;
 
 using System.Collections.Generic;
 using SysCompiler = System.Runtime.CompilerServices;

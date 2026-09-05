@@ -1,4 +1,4 @@
-namespace WpfApp;
+﻿namespace TextMirror.Wpf;
 
 using Wpf = System.Windows;
 

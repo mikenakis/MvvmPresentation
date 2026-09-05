@@ -1,4 +1,4 @@
-namespace WinFormsApp;
+﻿namespace TextMirror.WinForms;
 
 using Sys = System;
 using WinForms = System.Windows.Forms;
