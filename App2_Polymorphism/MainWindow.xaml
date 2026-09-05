@@ -1,0 +1,35 @@
+<Window x:Class="App2_Polymorphism.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        xmlns:vms="clr-namespace:App2_Polymorphism"
+        Title="Pattern 2: UI Polymorphism" Height="300" Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Window.Resources>
+        <ObjectDataProvider x:Key="PaymentTypeEnum" MethodName="GetValues" ObjectType="{x:Type sys:Enum}">
+            <ObjectDataProvider.MethodParameters>
+                <x:Type TypeName="vms:PaymentType"/>
+            </ObjectDataProvider.MethodParameters>
+        </ObjectDataProvider>
+    </Window.Resources>
+
+    <StackPanel Margin="20">
+        <TextBlock Text="Select Payment Method:" FontWeight="Bold" Margin="0,0,0,10"/>
+        
+        <ListBox ItemsSource="{Binding Source={StaticResource PaymentTypeEnum}}"
+                 SelectedItem="{Binding SelectedPaymentType}" Margin="0,0,0,15">
+            <ListBox.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <StackPanel Orientation="Horizontal"/>
+                </ItemsPanelTemplate>
+            </ListBox.ItemsPanel>
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <RadioButton Content="{Binding}" Margin="5" IsChecked="{Binding Path=IsSelected, RelativeSource={RelativeSource AncestorType=ListBoxItem}}"/>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+        <ContentControl Content="{Binding CurrentPaymentMethod}"/>
+    </StackPanel>
+</Window>

@@ -1,0 +1,16 @@
+<Window x:Class="App4_PolymorphicPlurality.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Pattern 4: UI Polymorphic Plurality" Height="450" Width="450"
+        WindowStartupLocation="CenterScreen">
+    <DockPanel Margin="20">
+        <UniformGrid DockPanel.Dock="Top" Columns="3" Margin="0,0,0,15">
+            <Button Content="+ Header" Command="{Binding AddHeaderCommand}" Padding="5"/>
+            <Button Content="+ Counter" Command="{Binding AddCounterCommand}" Padding="5" Margin="5,0"/>
+            <Button Content="+ Image" Command="{Binding AddImageCommand}" Padding="5"/>
+        </UniformGrid>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <ItemsControl ItemsSource="{Binding Widgets}"/>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

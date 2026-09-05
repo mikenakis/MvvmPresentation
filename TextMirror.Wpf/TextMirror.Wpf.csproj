@@ -5,4 +5,7 @@
 		<Nullable>enable</Nullable>
 		<UseWPF>true</UseWPF>
 	</PropertyGroup>
+	<ItemGroup>
+	  <ProjectReference Include="..\CommonLib\CommonLib.csproj" />
+	</ItemGroup>
 </Project>

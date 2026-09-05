@@ -1,6 +1,8 @@
 ﻿namespace TextMirror.Wpf;
 
-public class MainViewModel : BaseViewModel
+using CommonLib;
+
+public class MainViewModel : ViewModelBase
 {
 	public string Name { get; set => SetProperty( ref field, value ); } = string.Empty;
 
