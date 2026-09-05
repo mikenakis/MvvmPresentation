@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:TextMirror.Wpf"
         mc:Ignorable="d"
-        Title="WPF Text Mirror (Vanilla MVVM)" Height="200" Width="370"
+        Title="Text Mirror (WPF)" Height="200" Width="400"
         WindowStartupLocation="CenterScreen">
 
     <!-- Instantiating the ViewModel directly in XAML -->
@@ -14,7 +14,6 @@
     </Window.DataContext>
 
     <StackPanel Margin="20">
-        <!-- 1. Input Box Bound to ViewModel Name -->
         <Grid Margin="0,0,0,10">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto"/>
@@ -23,11 +22,7 @@
             <TextBlock Text="Enter Name:" VerticalAlignment="Center" Margin="0,0,10,0"/>
             <TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" Grid.Column="1"/>
         </Grid>
-
-        <!-- 2. CheckBox Bound to ViewModel IsBold -->
         <CheckBox Content="Make Bold" IsChecked="{Binding IsBold}" Margin="85,0,0,15"/>
-
-        <!-- 3. Preview Text Bound to ViewModel Name and IsBold -->
         <StackPanel Orientation="Horizontal">
             <TextBlock Text="Preview: "/>
             <TextBlock Text="{Binding Name}">
