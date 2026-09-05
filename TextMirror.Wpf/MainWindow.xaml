@@ -3,16 +3,11 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:TextMirror.Wpf"
+        xmlns:viewmodels="clr-namespace:TextMirror.Wpf"
         mc:Ignorable="d"
         Title="Text Mirror (WPF)" Height="200" Width="400"
-        WindowStartupLocation="CenterScreen">
-
-	<!-- Instantiating the ViewModel directly in XAML -->
-	<Window.DataContext>
-		<local:MainViewModel />
-	</Window.DataContext>
-
+        WindowStartupLocation="CenterScreen"
+        d:DataContext="{d:DesignInstance Type=viewmodels:MainViewModel}">
 	<StackPanel Margin="20">
 		<Grid Margin="0,0,0,10">
 			<Grid.ColumnDefinitions>
