@@ -2,7 +2,7 @@
 
 using CommonLib;
 
-public class MainViewModel : ViewModelBase
+public class MainViewModel : BaseViewModel
 {
 	public string Name { get; set => SetProperty( ref field, value ); } = string.Empty;
 

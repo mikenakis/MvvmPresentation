@@ -9,7 +9,7 @@ public enum PaymentType
 	Crypto
 }
 
-public abstract class PaymentMethodViewModel : ViewModelBase
+public abstract class PaymentMethodViewModel : BaseViewModel
 {
 	public abstract string Name { get; }
 }
@@ -35,7 +35,7 @@ public class CryptoPaymentViewModel : PaymentMethodViewModel
 	public string WalletAddress { get; set => SetProperty( ref field, value ); } = "0x71C...8976";
 }
 
-public class MainViewModel : ViewModelBase
+public class MainViewModel : BaseViewModel
 {
 	private PaymentMethodViewModel currentPaymentMethod;
 

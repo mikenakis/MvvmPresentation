@@ -1,14 +1,18 @@
 <Window x:Class="App2_Polymorphism.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
         xmlns:sys="clr-namespace:System;assembly=mscorlib"
-        xmlns:vms="clr-namespace:App2_Polymorphism"
         Title="Pattern 2: UI Polymorphism" Height="300" Width="400"
+        xmlns:viewmodels="clr-namespace:App2_Polymorphism"
+		d:DataContext="{d:DesignInstance Type=viewmodels:MainViewModel}"
         WindowStartupLocation="CenterScreen">
     <Window.Resources>
         <ObjectDataProvider x:Key="PaymentTypeEnum" MethodName="GetValues" ObjectType="{x:Type sys:Enum}">
             <ObjectDataProvider.MethodParameters>
-                <x:Type TypeName="vms:PaymentType"/>
+                <x:Type TypeName="viewmodels:PaymentType"/>
             </ObjectDataProvider.MethodParameters>
         </ObjectDataProvider>
     </Window.Resources>

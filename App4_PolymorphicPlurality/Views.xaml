@@ -1,8 +1,8 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                    xmlns:vms="clr-namespace:App4_PolymorphicPlurality">
+                    xmlns:viewmodels="clr-namespace:App4_PolymorphicPlurality">
 
-    <DataTemplate DataType="{x:Type vms:HeaderWidgetViewModel}">
+    <DataTemplate DataType="{x:Type viewmodels:HeaderWidgetViewModel}">
         <Border BorderBrush="SteelBlue" BorderThickness="2" CornerRadius="4" Padding="10" Margin="0,0,0,10" Background="#EBF3FA">
             <StackPanel>
                 <TextBlock Text="HEADER WIDGET" FontSize="10" FontWeight="Bold" Foreground="SteelBlue"/>
@@ -11,7 +11,7 @@
         </Border>
     </DataTemplate>
 
-    <DataTemplate DataType="{x:Type vms:CounterWidgetViewModel}">
+    <DataTemplate DataType="{x:Type viewmodels:CounterWidgetViewModel}">
         <Border BorderBrush="DarkGreen" BorderThickness="2" CornerRadius="4" Padding="10" Margin="0,0,0,10" Background="#EBFAEB">
             <StackPanel>
                 <TextBlock Text="COUNTER WIDGET" FontSize="10" FontWeight="Bold" Foreground="DarkGreen"/>
@@ -23,7 +23,7 @@
         </Border>
     </DataTemplate>
 
-    <DataTemplate DataType="{x:Type vms:ImageWidgetViewModel}">
+    <DataTemplate DataType="{x:Type viewmodels:ImageWidgetViewModel}">
         <Border BorderBrush="DarkMagenta" BorderThickness="2" CornerRadius="4" Padding="10" Margin="0,0,0,10" Background="#FAEBEF">
             <StackPanel>
                 <TextBlock Text="IMAGE WIDGET" FontSize="10" FontWeight="Bold" Foreground="DarkMagenta"/>

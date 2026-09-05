@@ -1,8 +1,8 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                    xmlns:vms="clr-namespace:App2_Polymorphism">
+                    xmlns:viewmodels="clr-namespace:App2_Polymorphism">
 
-    <DataTemplate DataType="{x:Type vms:CreditCardPaymentViewModel}">
+    <DataTemplate DataType="{x:Type viewmodels:CreditCardPaymentViewModel}">
         <Border BorderBrush="Blue" BorderThickness="1" CornerRadius="4" Padding="10" Background="#F0F4FF">
             <StackPanel>
                 <TextBlock Text="Credit Card Form" FontWeight="Bold" Foreground="Blue"/>
@@ -12,7 +12,7 @@
         </Border>
     </DataTemplate>
 
-    <DataTemplate DataType="{x:Type vms:PayPalPaymentViewModel}">
+    <DataTemplate DataType="{x:Type viewmodels:PayPalPaymentViewModel}">
         <Border BorderBrush="DarkOrange" BorderThickness="1" CornerRadius="4" Padding="10" Background="#FFF9F0">
             <StackPanel>
                 <TextBlock Text="PayPal Login Form" FontWeight="Bold" Foreground="DarkOrange"/>
@@ -22,7 +22,7 @@
         </Border>
     </DataTemplate>
 
-    <DataTemplate DataType="{x:Type vms:CryptoPaymentViewModel}">
+    <DataTemplate DataType="{x:Type viewmodels:CryptoPaymentViewModel}">
         <Border BorderBrush="Purple" BorderThickness="1" CornerRadius="4" Padding="10" Background="#FBF0FF">
             <StackPanel>
                 <TextBlock Text="Crypto Payment Gateway" FontWeight="Bold" Foreground="Purple"/>

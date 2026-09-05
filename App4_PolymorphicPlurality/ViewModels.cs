@@ -4,7 +4,7 @@ using CommonLib;
 using System.Collections.ObjectModel;
 using System.Windows.Input;
 
-public abstract class WidgetViewModel : ViewModelBase
+public abstract class WidgetViewModel : BaseViewModel
 {
 	public abstract string Title { get; }
 }
@@ -41,9 +41,9 @@ public class ImageWidgetViewModel : WidgetViewModel
 	public string Caption { get; set => SetProperty( ref field, value ); } = "Default Caption";
 }
 
-public class MainViewModel : ViewModelBase
+public class MainViewModel : BaseViewModel
 {
-	public ObservableCollection<WidgetViewModel> Widgets { get; } = new();
+	public ObservableCollection<WidgetViewModel> Widgets { get; } = [];
 
 	public ICommand AddHeaderCommand { get; }
 	public ICommand AddCounterCommand { get; }
@@ -54,8 +54,5 @@ public class MainViewModel : ViewModelBase
 		AddHeaderCommand = new RelayCommand( () => Widgets.Add( new HeaderWidgetViewModel() ) );
 		AddCounterCommand = new RelayCommand( () => Widgets.Add( new CounterWidgetViewModel() ) );
 		AddImageCommand = new RelayCommand( () => Widgets.Add( new ImageWidgetViewModel() ) );
-		Widgets.Add( new HeaderWidgetViewModel() );
-		Widgets.Add( new CounterWidgetViewModel() );
-		Widgets.Add( new ImageWidgetViewModel() );
 	}
 }

@@ -1,8 +1,8 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                    xmlns:vms="clr-namespace:App3_Plurality">
+                    xmlns:viewmodels="clr-namespace:App3_Plurality">
 
-    <DataTemplate DataType="{x:Type vms:TodoItemViewModel}">
+    <DataTemplate DataType="{x:Type viewmodels:TodoItemViewModel}">
         <Border BorderBrush="LightGray" BorderThickness="1" CornerRadius="3" Padding="8" Margin="0,0,0,5" Background="White">
             <Grid>
                 <Grid.ColumnDefinitions>

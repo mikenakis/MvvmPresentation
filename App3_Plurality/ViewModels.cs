@@ -4,7 +4,7 @@ using CommonLib;
 using System.Collections.ObjectModel;
 using System.Windows.Input;
 
-public class TodoItemViewModel : ViewModelBase
+public class TodoItemViewModel : BaseViewModel
 {
 	private string title;
 
@@ -26,7 +26,7 @@ public class TodoItemViewModel : ViewModelBase
 	}
 }
 
-public class MainViewModel : ViewModelBase
+public class MainViewModel : BaseViewModel
 {
 	private int itemCounter = 1;
 

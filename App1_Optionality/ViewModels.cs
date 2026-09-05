@@ -2,14 +2,9 @@ namespace App1_Optionality;
 
 using CommonLib;
 
-public class GiftDetailsViewModel : ViewModelBase
+public class MainViewModel : BaseViewModel
 {
-	public string GiftMessage { get => field; set => SetProperty( ref field, value ); } = "Happy Birthday!";
-}
-
-public class MainViewModel : ViewModelBase
-{
-	public bool HasGiftOptions
+	public bool HasChild
 	{
 		get;
 		set
@@ -17,10 +12,15 @@ public class MainViewModel : ViewModelBase
 			if( SetProperty( ref field, value ) )
 			{
 				// When true, instantiate child ViewModel; when false, assign null.
-				GiftDetails = value ? new GiftDetailsViewModel() : null;
+				Child = value ? new ChildViewModel() : null;
 			}
 		}
 	}
 
-	public GiftDetailsViewModel? GiftDetails { get; private set => SetProperty( ref field, value ); }
+	public ChildViewModel? Child { get; private set => SetProperty( ref field, value ); }
+}
+
+public class ChildViewModel : BaseViewModel
+{
+	public string Message { get; set => SetProperty( ref field, value ); } = "Happy Birthday!";
 }

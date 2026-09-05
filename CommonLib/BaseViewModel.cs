@@ -3,9 +3,8 @@ namespace CommonLib;
 using System;
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
-using System.Windows.Input;
 
-public abstract class ViewModelBase : INotifyPropertyChanged
+public abstract class BaseViewModel : INotifyPropertyChanged
 {
 	public event PropertyChangedEventHandler? PropertyChanged;
 
@@ -25,22 +24,4 @@ public abstract class ViewModelBase : INotifyPropertyChanged
 		OnPropertyChanged( propertyName );
 		return true;
 	}
-}
-
-public class RelayCommand : ICommand
-{
-	private readonly Action execute;
-	private readonly Func<bool>? canExecute;
-
-	public RelayCommand( Action execute, Func<bool>? canExecute = null )
-	{
-		this.execute = execute ?? throw new ArgumentNullException( nameof( execute ) );
-		this.canExecute = canExecute;
-	}
-
-	public event EventHandler? CanExecuteChanged;
-
-	public bool CanExecute( object? parameter ) => canExecute == null || canExecute.Invoke();
-
-	public void Execute( object? parameter ) => execute();
 }
