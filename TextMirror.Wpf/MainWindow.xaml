@@ -8,35 +8,35 @@
         Title="Text Mirror (WPF)" Height="200" Width="400"
         WindowStartupLocation="CenterScreen">
 
-    <!-- Instantiating the ViewModel directly in XAML -->
-    <Window.DataContext>
-        <local:MainViewModel />
-    </Window.DataContext>
+	<!-- Instantiating the ViewModel directly in XAML -->
+	<Window.DataContext>
+		<local:MainViewModel />
+	</Window.DataContext>
 
-    <StackPanel Margin="20">
-        <Grid Margin="0,0,0,10">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="Auto"/>
-                <ColumnDefinition Width="*"/>
-            </Grid.ColumnDefinitions>
-            <TextBlock Text="Enter Name:" VerticalAlignment="Center" Margin="0,0,10,0"/>
-            <TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" Grid.Column="1"/>
-        </Grid>
-        <CheckBox Content="Make Bold" IsChecked="{Binding IsBold}" Margin="85,0,0,15"/>
-        <StackPanel Orientation="Horizontal">
-            <TextBlock Text="Preview: "/>
-            <TextBlock Text="{Binding Name}">
-                <TextBlock.Style>
-                    <Style TargetType="TextBlock">
-                        <Setter Property="FontWeight" Value="Normal"/>
-                        <Style.Triggers>
-                            <DataTrigger Binding="{Binding IsBold}" Value="True">
-                                <Setter Property="FontWeight" Value="Bold"/>
-                            </DataTrigger>
-                        </Style.Triggers>
-                    </Style>
-                </TextBlock.Style>
-            </TextBlock>
-        </StackPanel>
-    </StackPanel>
+	<StackPanel Margin="20">
+		<Grid Margin="0,0,0,10">
+			<Grid.ColumnDefinitions>
+				<ColumnDefinition Width="Auto"/>
+				<ColumnDefinition Width="*"/>
+			</Grid.ColumnDefinitions>
+			<TextBlock Text="Enter Name:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+			<TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" Grid.Column="1"/>
+		</Grid>
+		<CheckBox Content="Make Bold" IsChecked="{Binding IsBold}" Margin="85,0,0,15"/>
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Text="Preview: "/>
+			<TextBlock Text="{Binding Name}">
+				<TextBlock.Style>
+					<Style TargetType="TextBlock">
+						<Setter Property="FontWeight" Value="Normal"/>
+						<Style.Triggers>
+							<DataTrigger Binding="{Binding IsBold}" Value="True">
+								<Setter Property="FontWeight" Value="Bold"/>
+							</DataTrigger>
+						</Style.Triggers>
+					</Style>
+				</TextBlock.Style>
+			</TextBlock>
+		</StackPanel>
+	</StackPanel>
 </Window>
