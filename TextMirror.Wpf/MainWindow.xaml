@@ -6,28 +6,16 @@
         xmlns:viewmodels="clr-namespace:TextMirror.Wpf"
         mc:Ignorable="d"
         Title="Text Mirror (WPF)" Height="200" Width="400"
-        d:DataContext="{d:DesignInstance Type=viewmodels:MainViewModel}"
-		WindowStartupLocation="CenterScreen">
+        d:DataContext="{d:DesignInstance Type=viewmodels:MainViewModel}">
 	<StackPanel Margin="20">
 		<StackPanel Orientation="Horizontal" Margin="0,0,0,10">
-			<TextBlock Text="Enter Name:" VerticalAlignment="Center" Margin="0,0,10,0"/>
-			<TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" Width="250"/>
+			<TextBlock Text="Enter phrase:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+			<TextBox Text="{Binding Phrase, UpdateSourceTrigger=PropertyChanged}" Width="250"/>
 		</StackPanel>
-		<CheckBox Content="Make Bold" IsChecked="{Binding IsBold}" Margin="85,0,0,15"/>
+		<CheckBox Content="Reverse" IsChecked="{Binding Reverse}" Margin="85,0,0,15"/>
 		<StackPanel Orientation="Horizontal">
-			<TextBlock Text="Preview: "/>
-			<TextBlock Text="{Binding Name}">
-				<TextBlock.Style>
-					<Style TargetType="TextBlock">
-						<Setter Property="FontWeight" Value="Normal"/>
-						<Style.Triggers>
-							<DataTrigger Binding="{Binding IsBold}" Value="True">
-								<Setter Property="FontWeight" Value="Bold"/>
-							</DataTrigger>
-						</Style.Triggers>
-					</Style>
-				</TextBlock.Style>
-			</TextBlock>
+			<TextBlock Text="Result: "/>
+			<TextBlock Text="{Binding Result}"/>
 		</StackPanel>
 	</StackPanel>
 </Window>

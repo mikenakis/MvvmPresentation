@@ -11,15 +11,7 @@ public class TodoItemViewModel : BaseViewModel
 		this.title = title;
 	}
 
-	public string Title
-	{
-		get => title;
-		set => SetProperty( ref title, value );
-	}
+	public string Title { get => title; set => SetProperty( ref title, value ); }
 
-	public bool IsCompleted
-	{
-		get;
-		set => SetProperty( ref field, value );
-	}
+	public bool IsCompleted { get; set => SetProperty( ref field, value ); }
 }

@@ -5,6 +5,9 @@
 		<Project Path="App3_Plurality/App3_Plurality.csproj" />
 		<Project Path="App4_PolymorphicPlurality/App4_PolymorphicPlurality.csproj" />
 	</Folder>
+	<Folder Name="/Solution Items/">
+		<File Path=".editorconfig" />
+	</Folder>
 	<Folder Name="/WinFormsVsWpf/">
 		<Project Path="TextMirror.WinForms/TextMirror.WinForms.csproj" />
 		<Project Path="TextMirror.Wpf/TextMirror.Wpf.csproj" />

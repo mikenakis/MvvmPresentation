@@ -8,18 +8,14 @@ public abstract class WidgetViewModel : BaseViewModel
 	public abstract string Title { get; }
 }
 
-public class HeaderWidgetViewModel : WidgetViewModel
+sealed class HeaderWidgetViewModel : WidgetViewModel
 {
 	public override string Title => "Header Widget";
 
-	public string HeaderText
-	{
-		get;
-		set => SetProperty( ref field, value );
-	} = "Section Title";
+	public string HeaderText { get; set => SetProperty( ref field, value ); } = "Section Title";
 }
 
-public class CounterWidgetViewModel : WidgetViewModel
+sealed class CounterWidgetViewModel : WidgetViewModel
 {
 	public override string Title => "Counter Widget";
 
@@ -33,7 +29,7 @@ public class CounterWidgetViewModel : WidgetViewModel
 	}
 }
 
-public class CaptionWidgetViewModel : WidgetViewModel
+sealed class CaptionWidgetViewModel : WidgetViewModel
 {
 	public override string Title => "Caption Widget";
 

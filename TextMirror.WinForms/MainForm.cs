@@ -1,35 +1,34 @@
 ﻿namespace TextMirror.WinForms;
 
+using System.Collections.Generic;
+using System.Linq;
 using Sys = System;
 using SysDraw = System.Drawing;
 using WinForms = System.Windows.Forms;
 
 public class MainForm : WinForms.Form
 {
-	private readonly WinForms.TextBox nameTextBox;
-	private readonly WinForms.CheckBox boldCheckBox;
-	private readonly WinForms.Label previewLabel;
+	readonly WinForms.TextBox phraseTextBox;
+	readonly WinForms.CheckBox reverseCheckBox;
+	readonly WinForms.Label resultLabel;
 
 	public MainForm()
 	{
 		Text = "Text Mirror (WinForms)";
-		//ClientSize = new SysDraw.Size( 350, 150 );
 		Size = new SysDraw.Size( 400, 200 );
-		StartPosition = WinForms.FormStartPosition.CenterScreen;
-		var promptLabel = new WinForms.Label { Text = "Enter Name:", Location = new SysDraw.Point( 20, 20 ), AutoSize = true };
-		nameTextBox = new WinForms.TextBox { Location = new SysDraw.Point( 110, 18 ), Width = 200 };
-		boldCheckBox = new WinForms.CheckBox { Text = "Make Bold", Location = new SysDraw.Point( 110, 50 ), AutoSize = true };
-		previewLabel = new WinForms.Label { Text = "Preview: ", Location = new SysDraw.Point( 20, 90 ), AutoSize = true };
-		Controls.AddRange( [promptLabel, nameTextBox, boldCheckBox, previewLabel] );
-		nameTextBox.TextChanged += updatePreview;
-		boldCheckBox.CheckedChanged += updatePreview;
+		var label1 = new WinForms.Label { Text = "Enter phrase:", Location = new SysDraw.Point( 20, 20 ), AutoSize = true };
+		phraseTextBox = new WinForms.TextBox { Location = new SysDraw.Point( 110, 18 ), Width = 200 };
+		reverseCheckBox = new WinForms.CheckBox { Text = "Reverse", Location = new SysDraw.Point( 110, 50 ), AutoSize = true };
+		var label2 = new WinForms.Label { Text = "Result: ", Location = new SysDraw.Point( 20, 90 ), AutoSize = true };
+		resultLabel = new WinForms.Label { Location = new SysDraw.Point( 80, 90 ), AutoSize = true };
+		Controls.AddRange( [label1, phraseTextBox, reverseCheckBox, label2, resultLabel] );
+		phraseTextBox.TextChanged += updateResult;
+		reverseCheckBox.CheckedChanged += updateResult;
 	}
 
-	private void updatePreview( object? sender, Sys.EventArgs e )
+	void updateResult( object? sender, Sys.EventArgs e )
 	{
-		previewLabel.Text = $"Preview: {nameTextBox.Text}";
-
-		SysDraw.FontStyle style = boldCheckBox.Checked ? SysDraw.FontStyle.Bold : SysDraw.FontStyle.Regular;
-		previewLabel.Font = new SysDraw.Font( previewLabel.Font, style );
+		IEnumerable<char> text = phraseTextBox.Text.ToCharArray().Where( char.IsLetter ).Select( char.ToLower );
+		resultLabel.Text = new string( [.. reverseCheckBox.Checked ? text.Reverse() : text] );
 	}
 }

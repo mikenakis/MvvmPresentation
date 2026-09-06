@@ -4,18 +4,20 @@ using CommonLib;
 
 public class MainViewModel : BaseViewModel
 {
-	public bool HasChild
-	{
-		get;
-		set
-		{
-			if( SetProperty( ref field, value ) )
-			{
-				// When true, instantiate child ViewModel; when false, assign null.
-				Child = value ? new ChildViewModel() : null;
-			}
-		}
-	}
+	public bool HasChild { get; set => SetProperty( ref field, value ); }
 
 	public ChildViewModel? Child { get; private set => SetProperty( ref field, value ); }
+
+	protected override void OnPropertyChanged( string? propertyName = null )
+	{
+		base.OnPropertyChanged( propertyName );
+		switch( propertyName )
+		{
+			case nameof( HasChild ):
+				Child = HasChild ? new ChildViewModel() : null;
+				break;
+			default:
+				break;
+		}
+	}
 }

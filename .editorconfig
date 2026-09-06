@@ -1,0 +1,10 @@
+﻿[*.cs]
+
+# IDE0061: Use expression body for local function
+dotnet_diagnostic.IDE0061.severity = none
+
+# IDE0290: Use primary constructor
+dotnet_diagnostic.IDE0290.severity = silent
+
+# IDE0011: Add braces
+dotnet_diagnostic.IDE0011.severity = none

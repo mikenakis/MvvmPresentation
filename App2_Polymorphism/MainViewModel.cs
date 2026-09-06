@@ -12,28 +12,30 @@ public class MainViewModel : BaseViewModel
 		currentPaymentMethod = new CreditCardPaymentViewModel();
 	}
 
-	public PaymentType SelectedPaymentType
-	{
-		get;
-		set
-		{
-			if( SetProperty( ref field, value ) )
-			{
-				// Instantiate corresponding derived ViewModel
-				CurrentPaymentMethod = value switch
-				{
-					PaymentType.CreditCard => new CreditCardPaymentViewModel(),
-					PaymentType.PayPal => new PayPalPaymentViewModel(),
-					PaymentType.Crypto => new CryptoPaymentViewModel(),
-					_ => throw new Sys.ArgumentOutOfRangeException()
-				};
-			}
-		}
-	} = PaymentType.CreditCard;
+	public PaymentType SelectedPaymentType { get; set => SetProperty( ref field, value ); } = PaymentType.CreditCard;
 
-	public PaymentMethodViewModel CurrentPaymentMethod
+	public PaymentMethodViewModel CurrentPaymentMethod { get => currentPaymentMethod; private set => SetProperty( ref currentPaymentMethod, value ); }
+
+	protected override void OnPropertyChanged( string? propertyName = null )
 	{
-		get => currentPaymentMethod;
-		private set => SetProperty( ref currentPaymentMethod, value );
+		base.OnPropertyChanged( propertyName );
+
+		switch( propertyName )
+		{
+			case nameof( SelectedPaymentType ):
+				onPaymentTypeChanged();
+				break;
+		}
+
+		void onPaymentTypeChanged()
+		{
+			CurrentPaymentMethod = SelectedPaymentType switch
+			{
+				PaymentType.CreditCard => new CreditCardPaymentViewModel(),
+				PaymentType.PayPal => new PayPalPaymentViewModel(),
+				PaymentType.Crypto => new CryptoPaymentViewModel(),
+				_ => throw new Sys.ArgumentOutOfRangeException()
+			};
+		}
 	}
 }
