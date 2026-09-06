@@ -19,8 +19,3 @@ public class MainViewModel : BaseViewModel
 
 	public ChildViewModel? Child { get; private set => SetProperty( ref field, value ); }
 }
-
-public class ChildViewModel : BaseViewModel
-{
-	public string Message { get; set => SetProperty( ref field, value ); } = "Happy Birthday!";
-}

@@ -23,10 +23,10 @@
         </Border>
     </DataTemplate>
 
-    <DataTemplate DataType="{x:Type viewmodels:ImageWidgetViewModel}">
+    <DataTemplate DataType="{x:Type viewmodels:CaptionWidgetViewModel}">
         <Border BorderBrush="DarkMagenta" BorderThickness="2" CornerRadius="4" Padding="10" Margin="0,0,0,10" Background="#FAEBEF">
             <StackPanel>
-                <TextBlock Text="IMAGE WIDGET" FontSize="10" FontWeight="Bold" Foreground="DarkMagenta"/>
+                <TextBlock Text="CAPTION WIDGET" FontSize="10" FontWeight="Bold" Foreground="DarkMagenta"/>
                 <TextBox Text="{Binding Caption, UpdateSourceTrigger=PropertyChanged}" Margin="0,5,0,0"/>
             </StackPanel>
         </Border>
