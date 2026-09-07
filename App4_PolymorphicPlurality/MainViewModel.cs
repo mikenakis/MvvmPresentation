@@ -1,6 +1,6 @@
 namespace App4_PolymorphicPlurality;
 
-using CommonLib;
+using ViewModelHelpers;
 using SysObjModel = System.Collections.ObjectModel;
 using WpfInput = System.Windows.Input;
 

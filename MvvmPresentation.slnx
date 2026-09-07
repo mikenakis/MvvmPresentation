@@ -14,7 +14,5 @@
 		<Project Path="Palindrome.WinForms/Palindrome.WinForms.csproj" />
 		<Project Path="Palindrome.Wpf/Palindrome.Wpf.csproj" />
 	</Folder>
-	<Project Path="CommonLib/CommonLib.csproj">
-		<Build Solution="Debug|*" Project="false" />
-	</Project>
+	<Project Path="ViewModelHelpers/ViewModelHelpers.csproj" />
 </Solution>

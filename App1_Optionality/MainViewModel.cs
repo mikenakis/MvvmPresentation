@@ -1,6 +1,6 @@
 namespace App1_Optionality;
 
-using CommonLib;
+using ViewModelHelpers;
 
 public class MainViewModel : BaseViewModel
 {

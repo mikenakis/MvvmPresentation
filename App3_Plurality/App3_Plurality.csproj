@@ -7,6 +7,6 @@
 		<ImplicitUsings>disable</ImplicitUsings>
 	</PropertyGroup>
 	<ItemGroup>
-		<ProjectReference Include="..\CommonLib\CommonLib.csproj" />
+		<ProjectReference Include="..\ViewModelHelpers\ViewModelHelpers.csproj" />
 	</ItemGroup>
 </Project>

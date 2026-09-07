@@ -1,6 +1,6 @@
 namespace App4_PolymorphicPlurality;
 
-using CommonLib;
+using ViewModelHelpers;
 using WpfInput = System.Windows.Input;
 
 public abstract class WidgetViewModel : BaseViewModel

@@ -1,12 +1,12 @@
 ﻿namespace Palindrome.Wpf;
 
-using CommonLib;
 using TextHelpers;
+using ViewModelHelpers;
 
 public class MainViewModel : BaseViewModel
 {
-	public string Phrase { get; set => SetProperty( ref field, value ); } = string.Empty;
-	public string Result { get; set => SetProperty( ref field, value ); } = string.Empty;
+	public string Phrase { get; set => SetProperty( ref field, value ); } = "";
+	public string Result { get; set => SetProperty( ref field, value ); } = "";
 
 	protected override void OnPropertyChanged( string? propertyName = null )
 	{
@@ -21,7 +21,7 @@ public class MainViewModel : BaseViewModel
 
 		void onPhraseChanged()
 		{
-			Result = Phrase.IsPalindrome() ? "Palindrome!" : string.Empty;
+			Result = Phrase.IsPalindrome() ? "Palindrome!" : "";
 		}
 	}
 }

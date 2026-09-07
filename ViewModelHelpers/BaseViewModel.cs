@@ -1,7 +1,6 @@
-namespace CommonLib;
+namespace ViewModelHelpers;
 
 using System.Collections.Generic;
-using Sys = System;
 using SysCompiler = System.Runtime.CompilerServices;
 using SysCompModel = System.ComponentModel;
 

@@ -1,6 +1,6 @@
 namespace App2_Polymorphism;
 
-using CommonLib;
+using ViewModelHelpers;
 
 public enum PaymentType
 {

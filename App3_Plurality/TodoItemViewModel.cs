@@ -1,6 +1,6 @@
 namespace App3_Plurality;
 
-using CommonLib;
+using ViewModelHelpers;
 
 public class TodoItemViewModel : BaseViewModel
 {

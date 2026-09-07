@@ -6,7 +6,7 @@
 		<UseWPF>true</UseWPF>
 	</PropertyGroup>
 	<ItemGroup>
-	  <ProjectReference Include="..\CommonLib\CommonLib.csproj" />
+	  <ProjectReference Include="..\ViewModelHelpers\ViewModelHelpers.csproj" />
 	  <ProjectReference Include="..\TextHelpers\TextHelpers.csproj" />
 	</ItemGroup>
 </Project>

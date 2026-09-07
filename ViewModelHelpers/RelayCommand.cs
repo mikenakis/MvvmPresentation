@@ -1,4 +1,4 @@
-namespace CommonLib;
+namespace ViewModelHelpers;
 
 using Sys = System;
 using WpfInput = System.Windows.Input;
