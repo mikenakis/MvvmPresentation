@@ -7,5 +7,6 @@
 	</PropertyGroup>
 	<ItemGroup>
 	  <ProjectReference Include="..\CommonLib\CommonLib.csproj" />
+	  <ProjectReference Include="..\TextHelpers\TextHelpers.csproj" />
 	</ItemGroup>
 </Project>

@@ -5,4 +5,7 @@
 		<Nullable>enable</Nullable>
 		<UseWindowsForms>true</UseWindowsForms>
 	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\TextHelpers\TextHelpers.csproj" />
+	</ItemGroup>
 </Project>

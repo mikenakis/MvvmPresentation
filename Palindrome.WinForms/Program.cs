@@ -1,4 +1,4 @@
-﻿namespace TextMirror.WinForms;
+﻿namespace Palindrome.WinForms;
 
 using Sys = System;
 using WinForms = System.Windows.Forms;

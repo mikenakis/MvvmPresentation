@@ -1,19 +1,18 @@
 <Solution>
+	<Folder Name="/_Solution Items/">
+		<File Path=".gitignore" />
+		<File Path=".editorconfig" />
+	</Folder>
 	<Folder Name="/Patterns/">
 		<Project Path="App1_Optionality/App1_Optionality.csproj" />
 		<Project Path="App2_Polymorphism/App2_Polymorphism.csproj" />
 		<Project Path="App3_Plurality/App3_Plurality.csproj" />
 		<Project Path="App4_PolymorphicPlurality/App4_PolymorphicPlurality.csproj" />
 	</Folder>
-	<Folder Name="/Solution Items/">
-		<File Path=".editorconfig" />
-	</Folder>
 	<Folder Name="/WinFormsVsWpf/">
-		<Project Path="TextMirror.WinForms/TextMirror.WinForms.csproj" />
-		<Project Path="TextMirror.Wpf/TextMirror.Wpf.csproj" />
-	</Folder>
-	<Folder Name="/_Solution Items/">
-		<File Path=".gitignore" />
+		<Project Path="TextHelpers/TextHelpers.csproj" />
+		<Project Path="Palindrome.WinForms/Palindrome.WinForms.csproj" />
+		<Project Path="Palindrome.Wpf/Palindrome.Wpf.csproj" />
 	</Folder>
 	<Project Path="CommonLib/CommonLib.csproj">
 		<Build Solution="Debug|*" Project="false" />

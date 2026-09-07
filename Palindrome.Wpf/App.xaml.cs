@@ -1,4 +1,4 @@
-﻿namespace TextMirror.Wpf;
+﻿namespace Palindrome.Wpf;
 
 using Wpf = System.Windows;
 
