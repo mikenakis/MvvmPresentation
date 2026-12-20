@@ -15,4 +15,5 @@
 		<Project Path="Palindrome.Wpf/Palindrome.Wpf.csproj" />
 	</Folder>
 	<Project Path="ViewModelHelpers/ViewModelHelpers.csproj" />
+	<Project Path="WinFormsApp1/WinFormsApp1.csproj" Id="fc64cca1-431e-422a-838e-683df40fde0b" />
 </Solution>

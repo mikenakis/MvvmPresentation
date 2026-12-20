@@ -1,5 +1,8 @@
 ﻿[*.cs]
 
+dotnet_diagnostic.IDE0040.severity = warning
+dotnet_style_require_accessibility_modifiers = omit_if_default
+
 # IDE0061: Use expression body for local function
 dotnet_diagnostic.IDE0061.severity = none
 

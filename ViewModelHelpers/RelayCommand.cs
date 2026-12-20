@@ -5,8 +5,8 @@ using WpfInput = System.Windows.Input;
 
 public class RelayCommand : WpfInput.ICommand
 {
-	private readonly Sys.Action execute;
-	private readonly Sys.Func<bool>? canExecute;
+	readonly Sys.Action execute;
+	readonly Sys.Func<bool>? canExecute;
 
 	public RelayCommand( Sys.Action execute, Sys.Func<bool>? canExecute = null )
 	{
